@@ -25,7 +25,7 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.2'
+          php-version: '8.3'
           tools: composer
 
       - name: Install dependencies
@@ -47,12 +47,12 @@ jobs:
     strategy:
       matrix:
         php-versions:
-          - '8.2'
           - '8.3'
           - '8.4'
           - '8.5'
+          - '8.6'
         include:
-          - php-versions: '8.6'
+          - php-versions: '8.7'
             experimental: true
             
     # Steps represent a sequence of tasks that will be executed as part of the job
