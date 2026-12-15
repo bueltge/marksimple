@@ -13,6 +13,7 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 * Create the unreadable test file in the system temp directory, so no `no_readable_file.txt` is left in the repository.
 * Remove the coverage reports from `phpunit.xml.dist` (no more "No code coverage driver" warning) and add the `composer coverage` script.
 * Reduce `.github/github-app.yml` to the supported `instructions` key and update the PHP requirement in the README.
+* Revert `phpunit/phpunit` to `^11.5 || ^12.5` (PHPUnit 13 requires PHP 8.4, the library supports PHP 8.2 and newer), re-lock for PHP 8.2, ignore PHPUnit major updates in Dependabot and test PHP 8.2 again in CI.
 * Update `antecedent/patchwork` to 2.2.5 and `stefanzweifel/git-auto-commit-action` to 7.
 
 ## 2.3.0 (2026-11-06)

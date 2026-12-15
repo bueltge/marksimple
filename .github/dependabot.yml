@@ -9,6 +9,10 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    ignore:
+      # PHPUnit 13 requires PHP 8.4, the library supports PHP 8.2 and newer
+      - dependency-name: "phpunit/phpunit"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
